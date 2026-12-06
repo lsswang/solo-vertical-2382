@@ -1,0 +1,383 @@
+{
+  "preserve_frame_first": {
+    "method": "preserve_frame_first",
+    "decision": "按公开约定先保整面框再看装配：第一期限即兑现“先看外面”（嵌片馆接受外面先看），整个原框留在架上的资格贯穿 T1→T2；第二期限改版件到位后合板成整面。",
+    "rack_id": "RACK-FLIP-01",
+    "total_capacity_mm3": 180000.0,
+    "timeline": [
+      {
+        "deadline": "T1",
+        "sides": [
+          {
+            "side_id": "SIDE-FRONT",
+            "hook_id": "HOOK-FRONT-01",
+            "hook_enabled": true,
+            "flip_direction": "front_to_back",
+            "operations_slot": "T1",
+            "capacity_mm3": 90000.0,
+            "set_id": "SET-NORMAL",
+            "view_kind": "full",
+            "delivered": true,
+            "mounted_eligibility": "full_face_installed",
+            "face_capacity_delivered_mm3": 90000.0
+          },
+          {
+            "side_id": "SIDE-BACK",
+            "hook_id": "HOOK-BACK-01",
+            "hook_enabled": true,
+            "flip_direction": "back_to_front",
+            "operations_slot": "T2",
+            "capacity_mm3": 90000.0,
+            "set_id": "SET-A",
+            "view_kind": "outside",
+            "delivered": true,
+            "mounted_eligibility": "full_face_held",
+            "face_capacity_delivered_mm3": 0.0,
+            "note": "先保整面框（原框留在展台），先看外面；装配待第二期限"
+          }
+        ],
+        "delivered_viewings": [
+          {
+            "deadline": "T1",
+            "side_id": "SIDE-FRONT",
+            "set_id": "SET-NORMAL",
+            "view_kind": "full"
+          },
+          {
+            "deadline": "T1",
+            "side_id": "SIDE-BACK",
+            "set_id": "SET-A",
+            "view_kind": "outside"
+          }
+        ],
+        "capacity": {
+          "rack_total_mm3": 180000.0,
+          "full_face_delivered_mm3": 90000.0,
+          "missed_full_face_capacity_mm3": 90000.0,
+          "permanent_net_loss_mm3": 0,
+          "full_face_installed_mm3": 90000.0,
+          "outside_view_held_mm3": 90000.0,
+          "piece_level_only_mm3": 0,
+          "blocked_mm3": 0,
+          "hook_disabled_mm3": 0,
+          "empty_mm3": 0
+        }
+      },
+      {
+        "deadline": "T2",
+        "sides": [
+          {
+            "side_id": "SIDE-FRONT",
+            "hook_id": "HOOK-FRONT-01",
+            "hook_enabled": true,
+            "flip_direction": "front_to_back",
+            "operations_slot": "T1",
+            "capacity_mm3": 90000.0,
+            "set_id": "SET-NORMAL",
+            "view_kind": "full",
+            "delivered": true,
+            "mounted_eligibility": "full_face_installed",
+            "face_capacity_delivered_mm3": 90000.0
+          },
+          {
+            "side_id": "SIDE-BACK",
+            "hook_id": "HOOK-BACK-01",
+            "hook_enabled": true,
+            "flip_direction": "back_to_front",
+            "operations_slot": "T2",
+            "capacity_mm3": 90000.0,
+            "set_id": "SET-A",
+            "view_kind": "full",
+            "delivered": true,
+            "mounted_eligibility": "full_face_installed",
+            "face_capacity_delivered_mm3": 90000.0
+          }
+        ],
+        "delivered_viewings": [
+          {
+            "deadline": "T2",
+            "side_id": "SIDE-FRONT",
+            "set_id": "SET-NORMAL",
+            "view_kind": "full"
+          },
+          {
+            "deadline": "T2",
+            "side_id": "SIDE-BACK",
+            "set_id": "SET-A",
+            "view_kind": "full"
+          }
+        ],
+        "capacity": {
+          "rack_total_mm3": 180000.0,
+          "full_face_delivered_mm3": 180000.0,
+          "missed_full_face_capacity_mm3": 0.0,
+          "permanent_net_loss_mm3": 0,
+          "full_face_installed_mm3": 180000.0,
+          "outside_view_held_mm3": 0,
+          "piece_level_only_mm3": 0,
+          "blocked_mm3": 0,
+          "hook_disabled_mm3": 0,
+          "empty_mm3": 0
+        }
+      }
+    ],
+    "delivered_at_T1": [
+      "SET-NORMAL@SIDE-FRONT:full",
+      "SET-A@SIDE-BACK:outside"
+    ],
+    "delivered_at_T2": [
+      "SET-NORMAL@SIDE-FRONT:full",
+      "SET-A@SIDE-BACK:full"
+    ],
+    "retained_eligibility": {
+      "SET-NORMAL": {
+        "at_T1": "full_face_installed",
+        "at_T2": "full_face_installed",
+        "view_at_T1": "full",
+        "view_at_T2": "full"
+      },
+      "SET-A": {
+        "at_T1": "full_face_held",
+        "at_T2": "full_face_installed",
+        "view_at_T1": "outside",
+        "view_at_T2": "full"
+      }
+    },
+    "capacity_at_T1": {
+      "rack_total_mm3": 180000.0,
+      "full_face_delivered_mm3": 90000.0,
+      "missed_full_face_capacity_mm3": 90000.0,
+      "permanent_net_loss_mm3": 0,
+      "full_face_installed_mm3": 90000.0,
+      "outside_view_held_mm3": 90000.0,
+      "piece_level_only_mm3": 0,
+      "blocked_mm3": 0,
+      "hook_disabled_mm3": 0,
+      "empty_mm3": 0
+    },
+    "capacity_at_T2": {
+      "rack_total_mm3": 180000.0,
+      "full_face_delivered_mm3": 180000.0,
+      "missed_full_face_capacity_mm3": 0.0,
+      "permanent_net_loss_mm3": 0,
+      "full_face_installed_mm3": 180000.0,
+      "outside_view_held_mm3": 0,
+      "piece_level_only_mm3": 0,
+      "blocked_mm3": 0,
+      "hook_disabled_mm3": 0,
+      "empty_mm3": 0
+    },
+    "permanent_net_loss_mm3": 0,
+    "peak_deferral_mm3": 90000.0
+  },
+  "pieces_first": {
+    "method": "pieces_first",
+    "decision": "先排可独自翻面的格片、到第二期限再合板：第一期限不兑现嵌片馆的公共整面（只保留格片级资格），第二期限才合板成整面；正常单仍先装成。",
+    "rack_id": "RACK-FLIP-01",
+    "total_capacity_mm3": 180000.0,
+    "timeline": [
+      {
+        "deadline": "T1",
+        "sides": [
+          {
+            "side_id": "SIDE-FRONT",
+            "hook_id": "HOOK-FRONT-01",
+            "hook_enabled": true,
+            "flip_direction": "front_to_back",
+            "operations_slot": "T1",
+            "capacity_mm3": 90000.0,
+            "set_id": "SET-NORMAL",
+            "view_kind": "full",
+            "delivered": true,
+            "mounted_eligibility": "full_face_installed",
+            "face_capacity_delivered_mm3": 90000.0
+          },
+          {
+            "side_id": "SIDE-BACK",
+            "hook_id": "HOOK-BACK-01",
+            "hook_enabled": true,
+            "flip_direction": "back_to_front",
+            "operations_slot": "T2",
+            "capacity_mm3": 90000.0,
+            "set_id": "SET-A",
+            "view_kind": "piece",
+            "delivered": false,
+            "mounted_eligibility": "piece_level_only",
+            "face_capacity_delivered_mm3": 0.0,
+            "note": "先排可独自翻面的格片；整面与公共面在第二期限再合板"
+          }
+        ],
+        "delivered_viewings": [
+          {
+            "deadline": "T1",
+            "side_id": "SIDE-FRONT",
+            "set_id": "SET-NORMAL",
+            "view_kind": "full"
+          }
+        ],
+        "capacity": {
+          "rack_total_mm3": 180000.0,
+          "full_face_delivered_mm3": 90000.0,
+          "missed_full_face_capacity_mm3": 90000.0,
+          "permanent_net_loss_mm3": 0,
+          "full_face_installed_mm3": 90000.0,
+          "outside_view_held_mm3": 0,
+          "piece_level_only_mm3": 90000.0,
+          "blocked_mm3": 0,
+          "hook_disabled_mm3": 0,
+          "empty_mm3": 0
+        }
+      },
+      {
+        "deadline": "T2",
+        "sides": [
+          {
+            "side_id": "SIDE-FRONT",
+            "hook_id": "HOOK-FRONT-01",
+            "hook_enabled": true,
+            "flip_direction": "front_to_back",
+            "operations_slot": "T1",
+            "capacity_mm3": 90000.0,
+            "set_id": "SET-NORMAL",
+            "view_kind": "full",
+            "delivered": true,
+            "mounted_eligibility": "full_face_installed",
+            "face_capacity_delivered_mm3": 90000.0
+          },
+          {
+            "side_id": "SIDE-BACK",
+            "hook_id": "HOOK-BACK-01",
+            "hook_enabled": true,
+            "flip_direction": "back_to_front",
+            "operations_slot": "T2",
+            "capacity_mm3": 90000.0,
+            "set_id": "SET-A",
+            "view_kind": "full",
+            "delivered": true,
+            "mounted_eligibility": "full_face_installed",
+            "face_capacity_delivered_mm3": 90000.0
+          }
+        ],
+        "delivered_viewings": [
+          {
+            "deadline": "T2",
+            "side_id": "SIDE-FRONT",
+            "set_id": "SET-NORMAL",
+            "view_kind": "full"
+          },
+          {
+            "deadline": "T2",
+            "side_id": "SIDE-BACK",
+            "set_id": "SET-A",
+            "view_kind": "full"
+          }
+        ],
+        "capacity": {
+          "rack_total_mm3": 180000.0,
+          "full_face_delivered_mm3": 180000.0,
+          "missed_full_face_capacity_mm3": 0.0,
+          "permanent_net_loss_mm3": 0,
+          "full_face_installed_mm3": 180000.0,
+          "outside_view_held_mm3": 0,
+          "piece_level_only_mm3": 0,
+          "blocked_mm3": 0,
+          "hook_disabled_mm3": 0,
+          "empty_mm3": 0
+        }
+      }
+    ],
+    "delivered_at_T1": [
+      "SET-NORMAL@SIDE-FRONT:full"
+    ],
+    "delivered_at_T2": [
+      "SET-NORMAL@SIDE-FRONT:full",
+      "SET-A@SIDE-BACK:full"
+    ],
+    "retained_eligibility": {
+      "SET-NORMAL": {
+        "at_T1": "full_face_installed",
+        "at_T2": "full_face_installed",
+        "view_at_T1": "full",
+        "view_at_T2": "full"
+      },
+      "SET-A": {
+        "at_T1": "piece_level_only",
+        "at_T2": "full_face_installed",
+        "view_at_T1": "piece",
+        "view_at_T2": "full"
+      }
+    },
+    "capacity_at_T1": {
+      "rack_total_mm3": 180000.0,
+      "full_face_delivered_mm3": 90000.0,
+      "missed_full_face_capacity_mm3": 90000.0,
+      "permanent_net_loss_mm3": 0,
+      "full_face_installed_mm3": 90000.0,
+      "outside_view_held_mm3": 0,
+      "piece_level_only_mm3": 90000.0,
+      "blocked_mm3": 0,
+      "hook_disabled_mm3": 0,
+      "empty_mm3": 0
+    },
+    "capacity_at_T2": {
+      "rack_total_mm3": 180000.0,
+      "full_face_delivered_mm3": 180000.0,
+      "missed_full_face_capacity_mm3": 0.0,
+      "permanent_net_loss_mm3": 0,
+      "full_face_installed_mm3": 180000.0,
+      "outside_view_held_mm3": 0,
+      "piece_level_only_mm3": 0,
+      "blocked_mm3": 0,
+      "hook_disabled_mm3": 0,
+      "empty_mm3": 0
+    },
+    "permanent_net_loss_mm3": 0,
+    "peak_deferral_mm3": 90000.0
+  },
+  "differences": {
+    "delivered_at_T1": {
+      "preserve_frame_first": [
+        "SET-NORMAL@SIDE-FRONT:full",
+        "SET-A@SIDE-BACK:outside"
+      ],
+      "pieces_first": [
+        "SET-NORMAL@SIDE-FRONT:full"
+      ]
+    },
+    "retained_eligibility_T1": {
+      "preserve_frame_first": {
+        "SET-NORMAL": {
+          "at_T1": "full_face_installed",
+          "at_T2": "full_face_installed",
+          "view_at_T1": "full",
+          "view_at_T2": "full"
+        },
+        "SET-A": {
+          "at_T1": "full_face_held",
+          "at_T2": "full_face_installed",
+          "view_at_T1": "outside",
+          "view_at_T2": "full"
+        }
+      },
+      "pieces_first": {
+        "SET-NORMAL": {
+          "at_T1": "full_face_installed",
+          "at_T2": "full_face_installed",
+          "view_at_T1": "full",
+          "view_at_T2": "full"
+        },
+        "SET-A": {
+          "at_T1": "piece_level_only",
+          "at_T2": "full_face_installed",
+          "view_at_T1": "piece",
+          "view_at_T2": "full"
+        }
+      }
+    },
+    "permanent_net_loss_mm3": {
+      "preserve_frame_first": 0,
+      "pieces_first": 0
+    },
+    "conclusion": "两种办法都装成正常单，且都不永久损失容量（第二期限两整面都兑现）。唯一真翻转板上，第一期限一次只能完成一个整面：先保整面框能在 T1 兑现嵌片馆“先看外面”、让原框资格留在架上（另一面被推迟，但不永久丢失）；先排格片则 T1 只留格片级资格、公共整面要到 T2 才兑现。"
+  }
+}

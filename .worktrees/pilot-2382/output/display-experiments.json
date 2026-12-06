@@ -1,0 +1,86 @@
+{
+  "experiment_1_normal_must_install": {
+    "set_id": "SET-NORMAL",
+    "side_id": "SIDE-FRONT",
+    "status": "ready",
+    "action": "install",
+    "summary": "正常单按注册面安装成功"
+  },
+  "experiment_2_revoke_then_restore_borrow": {
+    "borrow_overlap_id": "OV-A-INSERT",
+    "side_id": "SIDE-BACK",
+    "revoked": {
+      "forms_one_face": false,
+      "codes": [
+        "OVERLAP_NOT_AUTHORIZED"
+      ],
+      "install_status": "blocked",
+      "action": "retract"
+    },
+    "restored": {
+      "forms_one_face": true,
+      "codes": [],
+      "install_status": "ready",
+      "action": "install"
+    },
+    "other_sets_untouched": {
+      "set_id": "SET-NORMAL",
+      "install_status": "ready"
+    },
+    "question": "撤掉/还原这一条真实借框批准后，A 的两块是否还能合成同一面？",
+    "conclusion": "撤批准后合成同一面=False（OVERLAP_NOT_AUTHORIZED）；还原后合成同一面=True。批准是能挂载的硬条件，不是仅纸面。"
+  },
+  "experiment_3_disable_one_hook": {
+    "disabled_hook": "HOOK-BACK-01",
+    "runtime": {
+      "disabled_hooks": [
+        "HOOK-BACK-01"
+      ]
+    },
+    "incoming_sets": [
+      "SET-NORMAL",
+      "SET-A"
+    ],
+    "forms_one_face_with_hook_off": {
+      "SET-NORMAL": true,
+      "SET-A": true
+    },
+    "install_before": {
+      "SET-NORMAL": {
+        "status": "ready",
+        "action": "install"
+      },
+      "SET-A": {
+        "status": "ready",
+        "action": "install"
+      }
+    },
+    "install_with_hook_off": {
+      "SET-NORMAL": {
+        "status": "ready",
+        "action": "install",
+        "hook_id": "HOOK-FRONT-01"
+      },
+      "SET-A": {
+        "status": "blocked",
+        "action": "handover_to_viewing",
+        "hook_id": "HOOK-BACK-01"
+      }
+    },
+    "final_install_state": {
+      "installed": [
+        "SET-NORMAL"
+      ],
+      "not_mounted": [
+        "SET-A"
+      ]
+    },
+    "capacity": {
+      "rack_total_mm3": 180000.0,
+      "disabled_side_capacity_mm3": 90000.0,
+      "truly_unavailable_mm3": 90000.0,
+      "still_usable_mm3": 90000.0
+    },
+    "conclusion": "停用一侧挂钩后，两种来单的两块在物理上仍能合成同一面（合成不依赖挂钩）；但最终只在架: ['SET-NORMAL']；退下/交观看: ['SET-A']。真少掉的容量 = 90000.0mm³（整个停用面）。"
+  }
+}

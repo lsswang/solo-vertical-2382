@@ -1,0 +1,645 @@
+{
+  "exhibit_id": "EXHIBIT-2186-FLIP",
+  "assembly_sets": [
+    {
+      "set_id": "SET-NORMAL",
+      "build_id": "BUILD-NORMAL-LEGAL",
+      "build_found": true,
+      "chain_registered": true,
+      "datum_registered": true,
+      "frame_piece": {
+        "drawing_id": "D-BASE-NORMAL",
+        "name": "底坯图样",
+        "version": "N-2026.11-final",
+        "author": "陶模社·底坯组",
+        "present": true,
+        "summary_ok": true,
+        "received": true,
+        "original_ok": true,
+        "usable": true,
+        "reasons": []
+      },
+      "overlaid_piece": {
+        "drawing_id": "D-TOP-LEGAL",
+        "name": "面层图样",
+        "version": "TOP-N-origin-2",
+        "author": "林砚（面层作者）",
+        "present": true,
+        "summary_ok": true,
+        "received": true,
+        "original_ok": true,
+        "usable": true,
+        "reasons": []
+      },
+      "borrow": {
+        "overlap_id": "OV-NORMAL-FLANGE",
+        "found": true,
+        "authorized": true,
+        "authors_ok": true,
+        "revoked": false,
+        "authorization_ref": "AUTH-OV-2186-NORMAL",
+        "region_rect": [
+          2,
+          0,
+          2,
+          1
+        ],
+        "piece_drawing_ids": [
+          "D-BASE-NORMAL",
+          "D-TOP-LEGAL"
+        ],
+        "ok": true
+      },
+      "edges": [
+        {
+          "edge_id": "EDGE-NORMAL-OUTER",
+          "kind": "locked_outer",
+          "drawing_id": "D-BASE-NORMAL",
+          "block_id": "BASE-BODY",
+          "layer_id": "L-BASE",
+          "transform": [
+            0,
+            0
+          ],
+          "rect_physical": [
+            0,
+            0,
+            8,
+            6
+          ],
+          "cells": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              7,
+              5
+            ]
+          ],
+          "present": true
+        },
+        {
+          "edge_id": "EDGE-NORMAL-SEAM",
+          "kind": "seam",
+          "drawing_id": "D-BASE-NORMAL",
+          "block_id": "BASE-FLANGE",
+          "layer_id": "L-BASE",
+          "transform": [
+            0,
+            0
+          ],
+          "rect_physical": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "cells": [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "present": true
+        }
+      ],
+      "set_volume_mm3": 56800.0,
+      "can_form_one_face": true,
+      "issues": []
+    },
+    {
+      "set_id": "SET-A",
+      "build_id": "BUILD-A-INSET",
+      "build_found": true,
+      "chain_registered": true,
+      "datum_registered": true,
+      "frame_piece": {
+        "drawing_id": "D-A-BASE",
+        "name": "甲单底坯",
+        "version": "A-BASE-1",
+        "author": "陶模社·甲单组",
+        "present": true,
+        "summary_ok": true,
+        "received": true,
+        "original_ok": true,
+        "usable": true,
+        "reasons": []
+      },
+      "overlaid_piece": {
+        "drawing_id": "D-A-INSERT",
+        "name": "甲单独立嵌片",
+        "version": "A-INSERT-v1",
+        "author": "作者·甲纹样（苏）",
+        "present": true,
+        "summary_ok": true,
+        "received": true,
+        "original_ok": true,
+        "usable": true,
+        "reasons": []
+      },
+      "borrow": {
+        "overlap_id": "OV-A-INSERT",
+        "found": true,
+        "authorized": true,
+        "authors_ok": true,
+        "revoked": false,
+        "authorization_ref": "AUTH-A-REPLACEABLE-INSET",
+        "region_rect": [
+          1,
+          1,
+          4,
+          4
+        ],
+        "piece_drawing_ids": [
+          "D-A-BASE",
+          "D-A-INSERT"
+        ],
+        "ok": true
+      },
+      "edges": [
+        {
+          "edge_id": "EDGE-A-OUTER",
+          "kind": "locked_outer",
+          "drawing_id": "D-A-BASE",
+          "block_id": "A-BASE-BODY",
+          "layer_id": "L-A-BASE",
+          "transform": [
+            0,
+            0
+          ],
+          "rect_physical": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "cells": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "present": true
+        },
+        {
+          "edge_id": "EDGE-A-SEAM",
+          "kind": "seam",
+          "drawing_id": "D-A-INSERT",
+          "block_id": "A-INSERT-FRAME",
+          "layer_id": "L-A-INSERT",
+          "transform": [
+            1,
+            1
+          ],
+          "rect_physical": [
+            1,
+            1,
+            4,
+            4
+          ],
+          "cells": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "present": true
+        }
+      ],
+      "set_volume_mm3": 35200.0,
+      "can_form_one_face": true,
+      "issues": []
+    }
+  ],
+  "allowed_borrow_frames": [
+    {
+      "set_id": "SET-NORMAL",
+      "borrowed_frame_drawing_id": "D-BASE-NORMAL",
+      "overlaid_by": "D-TOP-LEGAL",
+      "overlap_id": "OV-NORMAL-FLANGE",
+      "authorization_ref": "AUTH-OV-2186-NORMAL"
+    },
+    {
+      "set_id": "SET-A",
+      "borrowed_frame_drawing_id": "D-A-BASE",
+      "overlaid_by": "D-A-INSERT",
+      "overlap_id": "OV-A-INSERT",
+      "authorization_ref": "AUTH-A-REPLACEABLE-INSET"
+    }
+  ],
+  "same_named_locations": [
+    {
+      "name": "面层图样",
+      "legal": {
+        "drawing_id": "D-TOP-LEGAL",
+        "build_id": "BUILD-NORMAL-LEGAL",
+        "transform": [
+          2,
+          0
+        ],
+        "usable_here": true
+      },
+      "other": {
+        "drawing_id": "D-TOP-ALT",
+        "build_id": "BUILD-TOP-ALT",
+        "transform": [
+          0,
+          0
+        ],
+        "usable_own_face": true,
+        "registered_to_legal_build": false
+      },
+      "note": "同名不同构建；D-TOP-ALT 仅获准在自身独立展面（BUILD-TOP-ALT）出现，不得装入法定普通单。"
+    }
+  ],
+  "authored_by": "registration chain + finalized builds (no new clay cut)"
+}

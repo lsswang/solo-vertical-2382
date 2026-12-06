@@ -1,0 +1,95 @@
+{
+  "exhibit_id": "EXHIBIT-2186-FLIP",
+  "title": "合展·可双面翻转陶板",
+  "note": "一面真正可翻转的展板。两块陶面各自代表一个馆的整坯；每块需由其两条登记边收束成一整面方可上架。翻转板前端/背端各有一个挂口与一份承载。",
+  "rack": {
+    "rack_id": "RACK-FLIP-01",
+    "sides": [
+      {
+        "side_id": "SIDE-FRONT",
+        "label": "翻转板正面",
+        "hook_id": "HOOK-FRONT-01",
+        "hook_enabled": true,
+        "capacity_mm3": 90000,
+        "segment_id": "SEG-FRONT-01",
+        "flip_direction": "front_to_back",
+        "operations_slot": "T1"
+      },
+      {
+        "side_id": "SIDE-BACK",
+        "label": "翻转板背面",
+        "hook_id": "HOOK-BACK-01",
+        "hook_enabled": true,
+        "capacity_mm3": 90000,
+        "segment_id": "SEG-BACK-01",
+        "flip_direction": "back_to_front",
+        "operations_slot": "T2"
+      }
+    ]
+  },
+  "galleries": [
+    {
+      "gallery_id": "GAL-NORMAL",
+      "name": "旧框馆（原框馆）",
+      "holds": "SET-NORMAL",
+      "accepts_outside_first": false,
+      "original_frame_must_remain": true,
+      "registered_side": "SIDE-FRONT",
+      "note": "已约明：原框必须留在展台，先在原地看；不接受先看外面。"
+    },
+    {
+      "gallery_id": "GAL-A",
+      "name": "嵌片馆（改版馆）",
+      "holds": "SET-A",
+      "accepts_outside_first": true,
+      "original_frame_must_remain": false,
+      "registered_side": "SIDE-BACK",
+      "note": "接受先看外面；获准局部改版的嵌片来件迟到，按公开约定可先保整面框再看装配。"
+    }
+  ],
+  "assembly_sets": [
+    {
+      "set_id": "SET-NORMAL",
+      "gallery_id": "GAL-NORMAL",
+      "build_id": "BUILD-NORMAL-LEGAL",
+      "original_frame_piece": "D-BASE-NORMAL",
+      "overlaid_piece": "D-TOP-LEGAL",
+      "borrow_overlap_id": "OV-NORMAL-FLANGE",
+      "edges": [
+        {"edge_id": "EDGE-NORMAL-OUTER", "kind": "locked_outer", "drawing_id": "D-BASE-NORMAL", "block_id": "BASE-BODY"},
+        {"edge_id": "EDGE-NORMAL-SEAM", "kind": "seam", "drawing_id": "D-BASE-NORMAL", "block_id": "BASE-FLANGE"}
+      ],
+      "allowed_sides": ["SIDE-FRONT"],
+      "note": "法定普通单；原框=底坯，面层覆于凸缘。"
+    },
+    {
+      "set_id": "SET-A",
+      "gallery_id": "GAL-A",
+      "build_id": "BUILD-A-INSET",
+      "original_frame_piece": "D-A-BASE",
+      "overlaid_piece": "D-A-INSERT",
+      "borrow_overlap_id": "OV-A-INSERT",
+      "edges": [
+        {"edge_id": "EDGE-A-OUTER", "kind": "locked_outer", "drawing_id": "D-A-BASE", "block_id": "A-BASE-BODY"},
+        {"edge_id": "EDGE-A-SEAM", "kind": "seam", "drawing_id": "D-A-INSERT", "block_id": "A-INSERT-FRAME"}
+      ],
+      "allowed_sides": ["SIDE-BACK"],
+      "arriving_piece_revision": "REV-A-01",
+      "note": "嵌片馆；局部改版嵌片（回字纹）迟到；原框可先保留，外面先看。"
+    }
+  ],
+  "same_named_drawings": [
+    {
+      "name": "面层图样",
+      "legal_drawing_id": "D-TOP-LEGAL",
+      "other_drawing_id": "D-TOP-ALT",
+      "legal_build_id": "BUILD-NORMAL-LEGAL",
+      "other_build_id": "BUILD-TOP-ALT",
+      "note": "同名不同构建；D-TOP-ALT 仅获准在自身独立展面（BUILD-TOP-ALT）出现，不得装入法定普通单。"
+    }
+  ],
+  "operations_slots": [
+    {"slot_id": "T1", "name": "第一期限（前排看整面）", "available": true},
+    {"slot_id": "T2", "name": "第二期限（合板/外面来件到位）", "available": true}
+  ]
+}
